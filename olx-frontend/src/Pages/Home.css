@@ -1,0 +1,44 @@
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:#ff6f00; /* OLX dark teal color */
+  color: white;
+  padding: 12px 20px;
+}
+
+.navbar-logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar-links button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 15px;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.navbar-links button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+}
+
+.navbar-links .active {
+  background: #00a49f; /* OLX accent color */
+  border-radius: 6px;
+}
+
+/* Center form area */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 60px);
+  padding-top: 40px;
+  background: #f8f9fa;
+}
